@@ -1114,5 +1114,977 @@
     "source": "10.232.123.133",
     "timestamp": "2026-05-29T02:51:56+00:00",
     "acknowledged": false
+  },
+  {
+    "id": "937451655d09",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:40:35+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c205617ae4e8",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 120.1ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:41:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "edc86f7da767",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:41:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "909316d38532",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:41:36+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6195242b2af8",
+    "level": "success",
+    "title": "Device 10.0.27.129 is UP",
+    "message": "Device 10.0.27.129 recovered",
+    "source": "10.0.27.129",
+    "timestamp": "2026-05-29T04:41:36+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f339178e0b59",
+    "level": "success",
+    "title": "Device 10.0.27.202 is UP",
+    "message": "Device 10.0.27.202 recovered",
+    "source": "10.0.27.202",
+    "timestamp": "2026-05-29T04:42:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5e10dec916c8",
+    "level": "success",
+    "title": "Device 10.0.27.200 is UP",
+    "message": "Device 10.0.27.200 recovered",
+    "source": "10.0.27.200",
+    "timestamp": "2026-05-29T04:42:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e5d314126067",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:42:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "85b352211d55",
+    "level": "success",
+    "title": "Device 10.0.27.126 is UP",
+    "message": "Device 10.0.27.126 recovered",
+    "source": "10.0.27.126",
+    "timestamp": "2026-05-29T04:42:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "139d57b5a0ed",
+    "level": "success",
+    "title": "Device 10.0.27.193 is UP",
+    "message": "Device 10.0.27.193 recovered",
+    "source": "10.0.27.193",
+    "timestamp": "2026-05-29T04:42:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ded51e39eb33",
+    "level": "success",
+    "title": "Device 10.0.27.212 is UP",
+    "message": "Device 10.0.27.212 recovered",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:42:37+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a1ff2bf151c9",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:42:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a4760ce147fe",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:42:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6da18d3ade4c",
+    "level": "warning",
+    "title": "Device 10.0.27.201 went DOWN",
+    "message": "Device 10.0.27.201 is unreachable (latency: 42.9ms)",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:42:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "dfcc90bb7ae5",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:42:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "37ad53ec0bde",
+    "level": "info",
+    "title": "Network Scan Complete",
+    "message": "Found 12 devices on 10.0.27.0/24",
+    "source": "",
+    "timestamp": "2026-05-29T04:42:44+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "7704e1583e29",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:43:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5db6024e031f",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 88.4ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:43:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "51cb880769e5",
+    "level": "warning",
+    "title": "Device 10.0.27.63 went DOWN",
+    "message": "Device 10.0.27.63 is unreachable (latency: 189.1ms)",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:43:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c8a84b8f07a6",
+    "level": "warning",
+    "title": "Device 10.0.27.201 went DOWN",
+    "message": "Device 10.0.27.201 is unreachable (latency: 64.9ms)",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:44:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2b9a23b99b23",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:44:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3049b3762800",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:44:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "56ea8044d41d",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:44:42+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b6090dfc205e",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 196.8ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:45:43+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8de8a7373127",
+    "level": "warning",
+    "title": "Device 10.0.27.212 went DOWN",
+    "message": "Device 10.0.27.212 is unreachable (latency: 95.6ms)",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:46:14+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d77ba07f502c",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:46:14+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3d496c255e0a",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 106.6ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:46:14+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bd8d1d57963d",
+    "level": "success",
+    "title": "Device 10.0.27.212 is UP",
+    "message": "Device 10.0.27.212 recovered",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:46:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d0cd0b93cd6a",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:46:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8baaf35d8593",
+    "level": "warning",
+    "title": "Device 10.0.27.63 went DOWN",
+    "message": "Device 10.0.27.63 is unreachable (latency: 107.0ms)",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:46:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b4a86fdaf6ea",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 84.8ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:47:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5be5a4216968",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:47:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b3dc428a6ad2",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:47:47+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "cb409ee3cd0f",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 34.8ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:47:47+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2778858d33f0",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "10b2109c8d07",
+    "level": "success",
+    "title": "Device 10.0.27.200 is UP",
+    "message": "Device 10.0.27.200 recovered",
+    "source": "10.0.27.200",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "71274fe2e944",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9622b2770d83",
+    "level": "success",
+    "title": "Device 10.0.27.126 is UP",
+    "message": "Device 10.0.27.126 recovered",
+    "source": "10.0.27.126",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5d22ed6c9e48",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3d1f92c5fc45",
+    "level": "success",
+    "title": "Device 10.0.27.202 is UP",
+    "message": "Device 10.0.27.202 recovered",
+    "source": "10.0.27.202",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3cb5ea29df27",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "955a1041e14b",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c0b6afb52c73",
+    "level": "success",
+    "title": "Device 10.0.27.193 is UP",
+    "message": "Device 10.0.27.193 recovered",
+    "source": "10.0.27.193",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "82be58712d83",
+    "level": "success",
+    "title": "Device 10.0.27.129 is UP",
+    "message": "Device 10.0.27.129 recovered",
+    "source": "10.0.27.129",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f5b9bfdc426a",
+    "level": "success",
+    "title": "Device 10.0.27.212 is UP",
+    "message": "Device 10.0.27.212 recovered",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:48:45+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "fcda8e08962e",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:49:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "153dfe11953b",
+    "level": "warning",
+    "title": "Device 10.0.27.205 went DOWN",
+    "message": "Device 10.0.27.205 is unreachable (latency: 94.6ms)",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:49:47+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8201d5e8f26e",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 39.4ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:50:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "cf2332a3551d",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:50:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bc776114e5cd",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:50:48+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "706bec004166",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 72.9ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:51:19+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6165391494a6",
+    "level": "warning",
+    "title": "Device 10.0.27.206 went DOWN",
+    "message": "Device 10.0.27.206 is unreachable (latency: 37.9ms)",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:51:50+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "199b838a34c3",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:52:20+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6afc3bd54d68",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 131.0ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:52:21+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a1eb22f9f8ef",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:52:21+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "093ab2a236e9",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:52:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "797c349ef919",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 301.0ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:52:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3c7046a68f6b",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:53:23+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e5832992b89b",
+    "level": "success",
+    "title": "Device 10.0.27.126 is UP",
+    "message": "Device 10.0.27.126 recovered",
+    "source": "10.0.27.126",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0931c8c13db1",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "35f8d46b3dd8",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0d84ccf61dc5",
+    "level": "success",
+    "title": "Device 10.0.27.202 is UP",
+    "message": "Device 10.0.27.202 recovered",
+    "source": "10.0.27.202",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ca61db1ca48a",
+    "level": "success",
+    "title": "Device 10.0.27.212 is UP",
+    "message": "Device 10.0.27.212 recovered",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "37ea42bc2183",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c9aaaf37c26d",
+    "level": "success",
+    "title": "Device 10.0.27.193 is UP",
+    "message": "Device 10.0.27.193 recovered",
+    "source": "10.0.27.193",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "41ee2667dfa9",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "038c7e30fa1f",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2a986644e33d",
+    "level": "success",
+    "title": "Device 10.0.27.200 is UP",
+    "message": "Device 10.0.27.200 recovered",
+    "source": "10.0.27.200",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "94480e452bed",
+    "level": "success",
+    "title": "Device 10.0.27.129 is UP",
+    "message": "Device 10.0.27.129 recovered",
+    "source": "10.0.27.129",
+    "timestamp": "2026-05-29T04:54:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f3e816f76c9a",
+    "level": "warning",
+    "title": "Device 10.0.27.201 went DOWN",
+    "message": "Device 10.0.27.201 is unreachable (latency: 64.1ms)",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:54:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9ccba6b923dd",
+    "level": "warning",
+    "title": "Device 10.0.27.206 went DOWN",
+    "message": "Device 10.0.27.206 is unreachable (latency: 31.5ms)",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:54:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "1e5259e545c0",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:54:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e7081f85b793",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:55:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "44c2f8a41cc9",
+    "level": "warning",
+    "title": "Device 10.0.27.63 went DOWN",
+    "message": "Device 10.0.27.63 is unreachable (latency: 446.2ms)",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:55:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3ab254f4da7e",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:55:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b436e0d99780",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 64.1ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:55:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b5a004f2fe9b",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:55:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "10c10465a0be",
+    "level": "warning",
+    "title": "Device 10.0.27.206 went DOWN",
+    "message": "Device 10.0.27.206 is unreachable (latency: 48.2ms)",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:55:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3463facf677c",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:55:41+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d6eb1da32e4c",
+    "level": "warning",
+    "title": "Device 10.0.27.205 went DOWN",
+    "message": "Device 10.0.27.205 is unreachable (latency: 388.4ms)",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:56:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6bb8aa58abce",
+    "level": "warning",
+    "title": "Device 10.0.27.63 went DOWN",
+    "message": "Device 10.0.27.63 is unreachable (latency: 336.5ms)",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:56:12+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "abee0355dc64",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:56:12+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3daed79c3c69",
+    "level": "warning",
+    "title": "Device 10.0.27.201 went DOWN",
+    "message": "Device 10.0.27.201 is unreachable (latency: 58.8ms)",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:56:42+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8e4ac6db3ceb",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:57:14+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "16cf2451433d",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:58:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f1aaaee3d96f",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:58:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "063128a00179",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 159.8ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:58:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b8940c46568d",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b7afacc9db55",
+    "level": "success",
+    "title": "Device 10.0.27.206 is UP",
+    "message": "Device 10.0.27.206 recovered",
+    "source": "10.0.27.206",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "97f9eec3756a",
+    "level": "success",
+    "title": "Device 10.0.27.63 is UP",
+    "message": "Device 10.0.27.63 recovered",
+    "source": "10.0.27.63",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "798844cc86c5",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3884cd442c22",
+    "level": "success",
+    "title": "Device 10.0.27.193 is UP",
+    "message": "Device 10.0.27.193 recovered",
+    "source": "10.0.27.193",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9db24dce6986",
+    "level": "success",
+    "title": "Device 10.0.27.126 is UP",
+    "message": "Device 10.0.27.126 recovered",
+    "source": "10.0.27.126",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "7e741963e0aa",
+    "level": "success",
+    "title": "Device 10.0.27.201 is UP",
+    "message": "Device 10.0.27.201 recovered",
+    "source": "10.0.27.201",
+    "timestamp": "2026-05-29T04:59:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a3fcfbaa6d6a",
+    "level": "success",
+    "title": "Device 10.0.27.129 is UP",
+    "message": "Device 10.0.27.129 recovered",
+    "source": "10.0.27.129",
+    "timestamp": "2026-05-29T04:59:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "074aa045d948",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T04:59:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2176e2ac1880",
+    "level": "success",
+    "title": "Device 10.0.27.212 is UP",
+    "message": "Device 10.0.27.212 recovered",
+    "source": "10.0.27.212",
+    "timestamp": "2026-05-29T04:59:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8a6f3f37a6fb",
+    "level": "success",
+    "title": "Device 10.0.27.200 is UP",
+    "message": "Device 10.0.27.200 recovered",
+    "source": "10.0.27.200",
+    "timestamp": "2026-05-29T04:59:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6f9c2ab5b26a",
+    "level": "success",
+    "title": "Device 10.0.27.202 is UP",
+    "message": "Device 10.0.27.202 recovered",
+    "source": "10.0.27.202",
+    "timestamp": "2026-05-29T04:59:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6a8a009cb6c8",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 71.7ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T04:59:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "165b50d37363",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 223.2ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T05:00:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2ec560784d5e",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T05:00:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "867507656f75",
+    "level": "warning",
+    "title": "Device 10.0.27.205 went DOWN",
+    "message": "Device 10.0.27.205 is unreachable (latency: 83.9ms)",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T05:01:13+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "1bf9a14ba40d",
+    "level": "success",
+    "title": "Device 10.0.27.29 is UP",
+    "message": "Device 10.0.27.29 recovered",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T05:01:44+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a95dd4dcd800",
+    "level": "warning",
+    "title": "Device 10.0.27.163 went DOWN",
+    "message": "Device 10.0.27.163 is unreachable (latency: 165.7ms)",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T05:01:44+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "94032e74a240",
+    "level": "success",
+    "title": "Device 10.0.27.205 is UP",
+    "message": "Device 10.0.27.205 recovered",
+    "source": "10.0.27.205",
+    "timestamp": "2026-05-29T05:01:44+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a6afb015bd1b",
+    "level": "warning",
+    "title": "Device 10.0.27.29 went DOWN",
+    "message": "Device 10.0.27.29 is unreachable (latency: 108.7ms)",
+    "source": "10.0.27.29",
+    "timestamp": "2026-05-29T05:02:15+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5e688bdea95e",
+    "level": "success",
+    "title": "Device 10.0.27.163 is UP",
+    "message": "Device 10.0.27.163 recovered",
+    "source": "10.0.27.163",
+    "timestamp": "2026-05-29T05:02:15+00:00",
+    "acknowledged": false
   }
 ]

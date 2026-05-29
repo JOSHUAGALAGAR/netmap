@@ -1321,5 +1321,1006 @@
     "message": "Link: tplink omada ccr / Port 2 \u2192 tplink omada 3782 / Port 1",
     "user": "system",
     "timestamp": "2026-05-29T04:13:20+00:00"
+  },
+  {
+    "id": "4186e6f7a046",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.29 (10.0.27.29)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:40:18+00:00"
+  },
+  {
+    "id": "1b837af99076",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:40:35+00:00"
+  },
+  {
+    "id": "6ff5f60c1681",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.63 (10.0.27.63)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:40:39+00:00"
+  },
+  {
+    "id": "3e04028d41b1",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:06+00:00"
+  },
+  {
+    "id": "b1ffee2d7e07",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:06+00:00"
+  },
+  {
+    "id": "7d660217875f",
+    "type": "discovery",
+    "message": "Discovered device: auth.gecko.ph (10.0.27.126)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:10+00:00"
+  },
+  {
+    "id": "6883a13edff2",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.129 (10.0.27.129)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:16+00:00"
+  },
+  {
+    "id": "3af9e3494301",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:36+00:00"
+  },
+  {
+    "id": "8aae89702d7d",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.129",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:36+00:00"
+  },
+  {
+    "id": "877235716690",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.163 (10.0.27.163)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:37+00:00"
+  },
+  {
+    "id": "05f66220f58f",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.193 (10.0.27.193)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:41:56+00:00"
+  },
+  {
+    "id": "38d5f407de06",
+    "type": "discovery",
+    "message": "Discovered device: Le-202411291158 (10.0.27.200)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:00+00:00"
+  },
+  {
+    "id": "cfcb9450eae7",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.201 (10.0.27.201)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:05+00:00"
+  },
+  {
+    "id": "90cb79eb0611",
+    "type": "discovery",
+    "message": "Discovered device: DESKTOP-VKRMBR2 (10.0.27.202)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:05+00:00"
+  },
+  {
+    "id": "38b34a509d1b",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.202",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:06+00:00"
+  },
+  {
+    "id": "19e77e8d739e",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.200",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:06+00:00"
+  },
+  {
+    "id": "707fbb044823",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:06+00:00"
+  },
+  {
+    "id": "a2a9d20d011d",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.126",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:07+00:00"
+  },
+  {
+    "id": "8cf2807c53b8",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.193",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:07+00:00"
+  },
+  {
+    "id": "f263be8b8864",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.205 (10.0.27.205)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:11+00:00"
+  },
+  {
+    "id": "a9057085ae24",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.206 (10.0.27.206)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:16+00:00"
+  },
+  {
+    "id": "f6fa3efbc726",
+    "type": "discovery",
+    "message": "Discovered device: 10.0.27.212 (10.0.27.212)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:23+00:00"
+  },
+  {
+    "id": "6dd0aaec1af2",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:37+00:00"
+  },
+  {
+    "id": "bd84c68a03bb",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:38+00:00"
+  },
+  {
+    "id": "49f325746f30",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:38+00:00"
+  },
+  {
+    "id": "044bedde92a3",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:38+00:00"
+  },
+  {
+    "id": "7c651e4fe984",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:38+00:00"
+  },
+  {
+    "id": "7200c81c4e48",
+    "type": "scan",
+    "message": "Network scan complete: 12 devices on 10.0.27.0/24",
+    "user": "system",
+    "timestamp": "2026-05-29T04:42:44+00:00"
+  },
+  {
+    "id": "c92abbbc42f0",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:43:09+00:00"
+  },
+  {
+    "id": "d0ab96167db2",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:43:40+00:00"
+  },
+  {
+    "id": "ee25e5f07b08",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:43:40+00:00"
+  },
+  {
+    "id": "641160d0e961",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:44:11+00:00"
+  },
+  {
+    "id": "12af1f4cc22a",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:44:11+00:00"
+  },
+  {
+    "id": "2de0b0e26f8b",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:44:11+00:00"
+  },
+  {
+    "id": "7a90d8599719",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:44:42+00:00"
+  },
+  {
+    "id": "0f26c1ae0a15",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:45:43+00:00"
+  },
+  {
+    "id": "04e9b9f6da53",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:14+00:00"
+  },
+  {
+    "id": "08c2c8e5f847",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:14+00:00"
+  },
+  {
+    "id": "a3dd1a24992c",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:14+00:00"
+  },
+  {
+    "id": "7a7a12217493",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:45+00:00"
+  },
+  {
+    "id": "09cc28037970",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:45+00:00"
+  },
+  {
+    "id": "f18ab37fe17a",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:46:45+00:00"
+  },
+  {
+    "id": "e2d5de4d1c1c",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:47:16+00:00"
+  },
+  {
+    "id": "d97310e30f4c",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:47:16+00:00"
+  },
+  {
+    "id": "6cf60a2ec07b",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:47:47+00:00"
+  },
+  {
+    "id": "4f4eddc5fc08",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:47:47+00:00"
+  },
+  {
+    "id": "4c19d138671d",
+    "type": "monitor",
+    "message": "Real-time monitoring started",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:44+00:00"
+  },
+  {
+    "id": "ad24f846346b",
+    "type": "auth",
+    "message": "User admin logged in (auto-login)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:44+00:00"
+  },
+  {
+    "id": "1054321d47a0",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "d951b7293816",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.200",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "9c4a7c76439e",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "9f6ca3794fed",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.126",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "0e44e763e84d",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "f8da057c8484",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.202",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "ea13330c5b01",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "8694b9c48bb4",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "5c8db6ac2dde",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.193",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "065ccd58d3d6",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.129",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "5b373f236063",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:48:45+00:00"
+  },
+  {
+    "id": "22a20c63e535",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:49:16+00:00"
+  },
+  {
+    "id": "334b2e08bb01",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:49:47+00:00"
+  },
+  {
+    "id": "6da42dd5f2dd",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:50:17+00:00"
+  },
+  {
+    "id": "92fb060ec2e2",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:50:17+00:00"
+  },
+  {
+    "id": "ea68148a01ca",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:50:48+00:00"
+  },
+  {
+    "id": "293f8a45bad4",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:51:19+00:00"
+  },
+  {
+    "id": "c075f864b0cb",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:51:50+00:00"
+  },
+  {
+    "id": "46e4cdbe9b9b",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:52:20+00:00"
+  },
+  {
+    "id": "ced98d7af34c",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:52:21+00:00"
+  },
+  {
+    "id": "fb02631c9c43",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:52:21+00:00"
+  },
+  {
+    "id": "3b23a817a31d",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:52:52+00:00"
+  },
+  {
+    "id": "a436b5764bf5",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:52:52+00:00"
+  },
+  {
+    "id": "95c5fcafe945",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:53:23+00:00"
+  },
+  {
+    "id": "afd2e6e8339d",
+    "type": "monitor",
+    "message": "Real-time monitoring started",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "3daf3d5e5eee",
+    "type": "auth",
+    "message": "User admin logged in (auto-login)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "b153a0f280c9",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.126",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "081dc66b2669",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "8a29419f92dd",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "79d9135461aa",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.202",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "ad2685bb3a6e",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "8dc1b01b6384",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "850047d64fb7",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.193",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "afeb0a4d447a",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "432f2978123d",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "efada9f0ffe5",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.200",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "cd74ca6b5548",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.129",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:07+00:00"
+  },
+  {
+    "id": "2c1912cb362f",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:38+00:00"
+  },
+  {
+    "id": "06428b005830",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:38+00:00"
+  },
+  {
+    "id": "197e7155e7af",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:54:38+00:00"
+  },
+  {
+    "id": "40bd9ee2b647",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:09+00:00"
+  },
+  {
+    "id": "3a26f51c983b",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:09+00:00"
+  },
+  {
+    "id": "542becb6fcfa",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:09+00:00"
+  },
+  {
+    "id": "d15a9270546c",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:10+00:00"
+  },
+  {
+    "id": "29f7c7c4cf8c",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:40+00:00"
+  },
+  {
+    "id": "ed561e40aa03",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:40+00:00"
+  },
+  {
+    "id": "ba261005ed79",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:55:41+00:00"
+  },
+  {
+    "id": "375dd8acb13c",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:56:11+00:00"
+  },
+  {
+    "id": "5783bc055024",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:56:12+00:00"
+  },
+  {
+    "id": "8c7a248e9366",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:56:12+00:00"
+  },
+  {
+    "id": "2435836dfe53",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:56:42+00:00"
+  },
+  {
+    "id": "41467e7368b2",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:57:14+00:00"
+  },
+  {
+    "id": "9de485d4448d",
+    "type": "delete",
+    "message": "Deleted switch: tplink omada rrc",
+    "user": "system",
+    "timestamp": "2026-05-29T04:57:51+00:00"
+  },
+  {
+    "id": "5de32993295e",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:58:16+00:00"
+  },
+  {
+    "id": "94320c8bcf39",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:58:16+00:00"
+  },
+  {
+    "id": "d144deaf4bfb",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:58:17+00:00"
+  },
+  {
+    "id": "6a000d3858a2",
+    "type": "create",
+    "message": "Link: pldt \u2192 tplink omada ccr (clone) / Port 1",
+    "user": "system",
+    "timestamp": "2026-05-29T04:58:25+00:00"
+  },
+  {
+    "id": "cdda494acbe4",
+    "type": "monitor",
+    "message": "Real-time monitoring started",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "f43537fb36b3",
+    "type": "auth",
+    "message": "User admin logged in (auto-login)",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "0a21055f2f83",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "05b2940aecc3",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "f0ff78ce4c60",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "a88a98563fb7",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "22d2e9240c33",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.193",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "ca7cd55a9dd9",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.126",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "553fc4e066da",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:09+00:00"
+  },
+  {
+    "id": "a744e4190d03",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.129",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:10+00:00"
+  },
+  {
+    "id": "fd68ecdd782e",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:10+00:00"
+  },
+  {
+    "id": "2ef342afa1da",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:10+00:00"
+  },
+  {
+    "id": "464203833217",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.200",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:10+00:00"
+  },
+  {
+    "id": "12bc51d2f74c",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.202",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:10+00:00"
+  },
+  {
+    "id": "3686a427b98d",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T04:59:40+00:00"
+  },
+  {
+    "id": "34317cbf99fd",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T05:00:11+00:00"
+  },
+  {
+    "id": "1e39b47fe7d4",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T05:00:11+00:00"
+  },
+  {
+    "id": "6334f9b4ccda",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T05:01:13+00:00"
+  },
+  {
+    "id": "ce212899e329",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T05:01:44+00:00"
+  },
+  {
+    "id": "7a8b837149bd",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T05:01:44+00:00"
+  },
+  {
+    "id": "92aab62f5d07",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T05:01:44+00:00"
+  },
+  {
+    "id": "10e74d2b0d02",
+    "type": "monitor",
+    "message": "Device DOWN: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:15+00:00"
+  },
+  {
+    "id": "619516990006",
+    "type": "monitor",
+    "message": "Device UP: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:15+00:00"
+  },
+  {
+    "id": "c3e2a26eccaf",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.212",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:23+00:00"
+  },
+  {
+    "id": "50720dc1b3ec",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.206",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:26+00:00"
+  },
+  {
+    "id": "0faaf8e64422",
+    "type": "delete",
+    "message": "Deleted isp: pldt",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:31+00:00"
+  },
+  {
+    "id": "36c9b4159f65",
+    "type": "delete",
+    "message": "Deleted switch: tplink omada 3782",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:43+00:00"
+  },
+  {
+    "id": "afd29d5dc820",
+    "type": "delete",
+    "message": "Deleted switch: tplink omada ccr (clone)",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:44+00:00"
+  },
+  {
+    "id": "3c24a13d7aae",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.29",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:46+00:00"
+  },
+  {
+    "id": "53f09108e3d0",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.63",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:48+00:00"
+  },
+  {
+    "id": "e03187e83fe4",
+    "type": "delete",
+    "message": "Deleted device: auth.gecko.ph",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:49+00:00"
+  },
+  {
+    "id": "0eea595ba01f",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.129",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:50+00:00"
+  },
+  {
+    "id": "9e8ca803c89c",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.163",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:52+00:00"
+  },
+  {
+    "id": "de464bbd5438",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.193",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:53+00:00"
+  },
+  {
+    "id": "284d328942bb",
+    "type": "delete",
+    "message": "Deleted device: Le-202411291158",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:54+00:00"
+  },
+  {
+    "id": "cbbf85c5bad1",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.201",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:55+00:00"
+  },
+  {
+    "id": "f193ff236fac",
+    "type": "delete",
+    "message": "Deleted device: DESKTOP-VKRMBR2",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:57+00:00"
+  },
+  {
+    "id": "b1d801a6c008",
+    "type": "delete",
+    "message": "Deleted device: 10.0.27.205",
+    "user": "system",
+    "timestamp": "2026-05-29T05:02:58+00:00"
   }
 ]
