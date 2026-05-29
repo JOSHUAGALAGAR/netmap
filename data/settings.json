@@ -1,0 +1,12 @@
+{
+  "theme": "light",
+  "monitor_interval": 30,
+  "diagram": {
+    "gridSize": 20,
+    "background": "#f0ede5",
+    "grid": true,
+    "arrows": true,
+    "guides": true,
+    "page": true
+  }
+}

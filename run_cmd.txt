@@ -1,2 +1,17 @@
 cd C:\Users\Administrator\Documents\netmap
 py -3 app.py
+
+
+cd "c:\Users\Administrator\Documents\netmap v1.1\netmap"
+
+
+py -3 app.py
+
+
+Option 2: Desktop GUI App
+If you prefer a native desktop application with the same functionality:
+
+cd "c:\Users\Administrator\Documents\netmap v1.1\netmap"
+py -3 run_gui.py
+
+

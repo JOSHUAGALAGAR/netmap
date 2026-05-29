@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "6a7b10ccb722",
+    "level": "success",
+    "title": "Device UP: Core-SW-01",
+    "message": "10.0.0.1 recovered",
+    "source": "10.0.0.1",
+    "timestamp": "2026-05-28T14:38:36+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "49fa3fde8ab8",
+    "level": "success",
+    "title": "Device UP: tplink omada",
+    "message": "10.120.43.32 recovered",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T14:42:39+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4651b7dc9510",
+    "level": "success",
+    "title": "Device UP: tplink omada",
+    "message": "10.120.43.32 recovered",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T14:52:58+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ebd30fe88b69",
+    "level": "info",
+    "title": "Network Scan Complete",
+    "message": "Found 0 devices on 192.168.1.0/24",
+    "source": "",
+    "timestamp": "2026-05-28T15:08:19+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "754fe1855dfb",
+    "level": "success",
+    "title": "Device UP: tplink omada",
+    "message": "10.120.43.32 recovered",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T15:40:51+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "07f573e27055",
+    "level": "warning",
+    "title": "Device DOWN: tplink omada",
+    "message": "10.120.43.32 is unreachable (latency: 498.4ms)",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T15:42:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9e6c16a83c9c",
+    "level": "success",
+    "title": "Device UP: tplink omada",
+    "message": "10.120.43.32 recovered",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T15:42:18+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "830d77c3e0e9",
+    "level": "success",
+    "title": "Device UP: tplink omada",
+    "message": "10.120.43.32 recovered",
+    "source": "10.120.43.32",
+    "timestamp": "2026-05-28T15:42:47+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2576832943a1",
+    "level": "success",
+    "title": "Device UP: tplink omada ccr",
+    "message": "10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:17:02+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "628cbba74960",
+    "level": "warning",
+    "title": "Device DOWN: tplink omada ccr",
+    "message": "10.232.123.133 is unreachable (latency: 203.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:17:32+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c16f2e0118fc",
+    "level": "success",
+    "title": "Device UP: tplink omada ccr",
+    "message": "10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:18:03+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ecfea98df7e5",
+    "level": "warning",
+    "title": "Device DOWN: tplink omada ccr",
+    "message": "10.232.123.133 is unreachable (latency: 126.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:18:33+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8a195a3f7e06",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:45:51+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2ffb1cdffada",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 25.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:46:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0b4eaadfb4c1",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:47:22+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "508c290fb159",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 170.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:47:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "99751c81d77b",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:48:23+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ee8b6e75fa57",
+    "level": "success",
+    "title": "Device UP: tplink omada ccr",
+    "message": "10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:51:16+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ea009c2542e6",
+    "level": "success",
+    "title": "Device UP: tplink omada ccr",
+    "message": "10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:52:20+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f677f63ee823",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:56:26+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "cc17d44567a8",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 168.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:56:56+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ff2d43204e69",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:57:27+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "36718318c04a",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 145.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:57:57+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d541ed86741e",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:58:27+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "afdb6b065939",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 205.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:58:57+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0e54b44c5dd3",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:59:28+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2f0a1239dd49",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 116.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T01:59:58+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "077112cd4865",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:00:28+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b74fa0a483c0",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 96.1ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:00:58+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9cec5bd6e606",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:01:29+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3b7db3cc5b0f",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 134.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:01:59+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "6c03a379c991",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:02:29+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b18b29ebdc5a",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 157.6ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:02:59+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5eb0ea1111c1",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:03:30+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3c21b319d2b8",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 152.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:04:00+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5abc7b36e099",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:04:30+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a0aa9d242317",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 148.3ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:05:00+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "de763371d367",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:05:31+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3d3bb60edeb0",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 138.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:06:01+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "30636990e651",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:06:31+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4422a1501dc0",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 117.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:07:01+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e74040efff9a",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:07:32+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9fc5fd6ffe29",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 148.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:08:02+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "006edb988aaa",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:08:32+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bb7e495f9319",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 154.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:09:02+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4242ca7722b9",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:09:33+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3d77f23229e6",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 155.5ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:10:03+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f758f84d757d",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:10:33+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "18bd448bc263",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 111.1ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:11:03+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4cc7016d744b",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:11:34+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4a95c2823090",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 137.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:12:04+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "90fbe1c062d6",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:12:34+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e9f033f38027",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 124.1ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:13:04+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "025a06e05021",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:13:35+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d88c9c3dc841",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 150.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:14:05+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "84b9eb3e4ffe",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:14:35+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "10f2993a9ddb",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 151.6ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:15:05+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "32552f68eb83",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:15:36+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e16121751638",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 52.1ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:16:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bb7842050e62",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:16:36+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8864723e14e2",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 118.1ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:17:06+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b2f21ea1b67d",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:17:37+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ac6fb02bc137",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 132.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:18:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "95ac358b5f11",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:18:37+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d3fe68df2ae1",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 95.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:19:07+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ed133f010ce0",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:19:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5143b1382e2c",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 56.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:20:08+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "38a910003009",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:20:38+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "1eff53f38ec9",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 110.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:21:08+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "28df85801173",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:21:39+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e0f528a0311d",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 125.5ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:22:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "95c3b3187d2f",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:22:39+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "34a432fa5f4b",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 137.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:23:09+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "78e71faf3481",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:23:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c12f2f0e8f3f",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 172.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:24:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bea26dd56b29",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:24:40+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ae38d0bd49e8",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 119.4ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:25:10+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "2e4b458cec6b",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:25:41+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e5a155de5637",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 154.6ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:26:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4363244ff64e",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:26:41+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5a8c1102fd35",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 134.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:27:11+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "81b3463d1a3c",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:27:42+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "1158cf0aa78e",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 105.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:28:12+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ef06fec93bc1",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:28:42+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "81383889a989",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 161.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:29:12+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "8fd51229fded",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:32:46+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "30000a21419f",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 262.7ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:33:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "27ea50725c6a",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:33:47+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c5b0a9b82b80",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 163.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:34:17+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "09eb74f967b4",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:34:48+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "58853c3d25fc",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 130.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:35:18+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "08bc5a136849",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:35:48+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "14e43152050b",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 69.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:36:18+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "d418103c52f7",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:36:49+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "42d56ccb41a5",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 135.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:37:19+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "f1f6a41f1752",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:37:49+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "33f25002be64",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 61.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:38:19+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3b7952e4de27",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:38:50+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ebc139c70425",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 141.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:39:20+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e564c7ecc45f",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:39:50+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "19e87fa7a72a",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 149.8ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:40:20+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "1f9b9980473b",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:40:51+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0c2d640df085",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 151.4ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:41:21+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a6c1ccab49c4",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:41:51+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "69a794ab03a1",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 120.5ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:42:21+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "5710a54cb16e",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:42:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c494036452a6",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 88.3ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:43:22+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "876be257219c",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:43:52+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "c2d537c9ad5d",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 142.6ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:44:22+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "09602faa6209",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:44:53+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "e28963a6aa5e",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 169.2ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:45:23+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "44d20c32393c",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:45:53+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "3e0fa37547ab",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 112.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:46:23+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9f51dcf271ba",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:46:54+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bcbd08cd3884",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 159.9ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:47:24+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "bb8ea4a943fb",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:47:54+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "4a5db36d1649",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 146.4ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:48:24+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ac298e3ac113",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:48:55+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "a54f55271576",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 132.6ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:49:25+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "0fd3ec44b739",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:49:55+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "fce66ae4db51",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 133.0ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:50:25+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "ef5d947b8027",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:50:56+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "b69494e307ba",
+    "level": "warning",
+    "title": "Device 10.232.123.133 went DOWN",
+    "message": "Device 10.232.123.133 is unreachable (latency: 67.5ms)",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:51:26+00:00",
+    "acknowledged": false
+  },
+  {
+    "id": "9398cf9429ee",
+    "level": "success",
+    "title": "Device 10.232.123.133 is UP",
+    "message": "Device 10.232.123.133 recovered",
+    "source": "10.232.123.133",
+    "timestamp": "2026-05-29T02:51:56+00:00",
+    "acknowledged": false
+  }
+]

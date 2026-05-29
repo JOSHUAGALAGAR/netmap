@@ -1,297 +1,347 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Network Mapper</title>
-    <link rel="stylesheet" href="/styles.css">
-    <script defer src="/app.js"></script>
-  </head>
-  <body>
-    <div class="app-shell">
-      <header class="topbar">
-        <div>
-          <p class="eyebrow">Network Mapper</p>
-          <h1>Infrastructure Map</h1>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Network Mapper - Enterprise Network Management Platform">
+  <title>Network Mapper - Enterprise Edition</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <!-- ════════════════════════════════════════════════════ -->
+  <!--  LOGIN SCREEN                                        -->
+  <!-- ════════════════════════════════════════════════════ -->
+  <div class="login-container" id="loginScreen">
+    <div class="login-box">
+      <div class="login-logo">
+        <h1>🌐 Network Mapper</h1>
+        <p>Enterprise Network Management Platform</p>
+      </div>
+      <div class="login-error" id="loginError"></div>
+      <form id="loginForm" autocomplete="off">
+        <div class="form-group">
+          <label for="loginUser">Username</label>
+          <input type="text" id="loginUser" class="form-input" placeholder="Enter username" value="admin" required>
         </div>
-        <div class="metrics" aria-label="Network summary">
-          <div><span id="ispCount">0</span><small>ISPs</small></div>
-          <div><span id="switchCount">0</span><small>Switches</small></div>
-          <div><span id="portCount">0</span><small>Ports</small></div>
-          <div><span id="connectionCount">0</span><small>Links</small></div>
+        <div class="form-group">
+          <label for="loginPass">Password</label>
+          <input type="password" id="loginPass" class="form-input" placeholder="Enter password" value="admin" required>
         </div>
-      </header>
+        <button type="submit" class="btn btn-primary">Sign In</button>
+      </form>
+    </div>
+  </div>
 
-      <main class="workspace">
-        <aside class="panel controls-panel" aria-label="Network controls">
-          <div class="tabs" role="tablist" aria-label="Add network asset">
-            <button class="tab is-active" data-tab="isp" type="button">ISP</button>
-            <button class="tab" data-tab="switch" type="button">Switch</button>
-            <button class="tab" data-tab="port" type="button">Port</button>
-            <button class="tab" data-tab="connection" type="button">Link</button>
+  <!-- ════════════════════════════════════════════════════ -->
+  <!--  APP SHELL                                          -->
+  <!-- ════════════════════════════════════════════════════ -->
+  <div class="app-shell" id="appShell" style="display:none">
+
+    <!-- Top Navigation -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-brand">
+        <span class="brand-icon">🌐</span>
+        <span>Network Mapper</span>
+      </div>
+      <nav class="topbar-nav">
+        <button class="nav-btn is-active" data-view="topology" id="viewTopologyBtn">🗺️ Topology</button>
+        <button class="nav-btn" data-view="dashboard" id="viewDashboardBtn">📊 Dashboard</button>
+      </nav>
+      <div class="topbar-metrics" id="topMetrics">
+        <div class="metric-item"><span class="metric-value" id="metricIsps">0</span><div class="metric-label">ISPs</div></div>
+        <div class="metric-item"><span class="metric-value" id="metricSwitches">0</span><div class="metric-label">Switches</div></div>
+        <div class="metric-item"><span class="metric-value" id="metricDevices">0</span><div class="metric-label">Devices</div></div>
+        <div class="metric-item"><span class="metric-value" id="metricLinks">0</span><div class="metric-label">Links</div></div>
+        <div class="metric-item"><span class="metric-value" id="metricPorts">0</span><div class="metric-label">Ports</div></div>
+        <div class="metric-item"><span class="metric-value" id="metricWireless">0</span><div class="metric-label">Wireless</div></div>
+      </div>
+      <div class="topbar-actions">
+        <span class="monitor-dot up" id="monitorDot" title="Monitoring active"></span>
+        <button class="btn-icon" id="alertsBtn" title="Alerts & Notifications">🔔</button>
+        <button class="btn-icon" id="logsBtn" title="Event Logs">📋</button>
+        <button class="btn-icon" id="exportBtn" title="Export Network">📤</button>
+        <button class="btn-icon theme-toggle" id="themeToggle" title="Toggle dark/light mode">🌙</button>
+        <span class="user-badge" id="userBadge"><span id="userName">Admin</span><span class="role-tag" id="userRole">ADMIN</span></span>
+        <button class="btn-icon" id="logoutBtn" title="Logout">🚪</button>
+      </div>
+    </header>
+
+    <!-- Scan Progress Bar -->
+    <div class="scan-progress" id="scanProgress">
+      <span>🔍 Scanning...</span>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <span class="progress-text" id="progressText">0%</span>
+      <span class="progress-text" id="progressFound">— 0 found</span>
+      <span class="progress-stop" id="scanStopBtn">✕ Stop</span>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+
+      <!-- Left Sidebar -->
+      <aside class="sidebar-left" id="sidebarLeft">
+        <div class="sidebar-tabs">
+          <button class="sidebar-tab is-active" data-form="isp">ISP</button>
+          <button class="sidebar-tab" data-form="switch">Switch</button>
+          <button class="sidebar-tab" data-form="port">Port</button>
+          <button class="sidebar-tab" data-form="link">Link</button>
+          <button class="sidebar-tab" data-form="vlan">VLAN</button>
+        </div>
+        <div class="sidebar-content" id="sidebarContent">
+          <!-- ISP Form -->
+          <div class="form-section is-active" id="formIsp">
+            <h4>Add ISP / Circuit</h4>
+            <div class="form-field">
+              <label>Name</label>
+              <input type="text" id="ispName" placeholder="e.g. Globe Primary">
+            </div>
+            <div class="form-field">
+              <label>Public IP</label>
+              <input type="text" id="ispIp" placeholder="203.0.113.10/30">
+            </div>
+            <div class="form-field">
+              <label>Circuit ID</label>
+              <input type="text" id="ispCid" placeholder="DIA-120045">
+            </div>
+            <div class="form-field">
+              <label>Contact</label>
+              <input type="text" id="ispContact" placeholder="noc@example.com">
+            </div>
+            <div class="form-field">
+              <label>Status</label>
+              <select id="ispStatus">
+                <option value="active">Active</option>
+                <option value="planned">Planned</option>
+                <option value="maintenance">Maintenance</option>
+              </select>
+            </div>
+            <div class="form-action">
+              <button class="btn btn-primary" id="addIspBtn">Add ISP</button>
+            </div>
           </div>
 
-          <form class="asset-form is-active" id="ispForm" data-form="isp">
-            <label>
-              ISP name
-              <input name="name" required placeholder="Globe Primary">
-            </label>
-            <label>
-              Circuit ID
-              <input name="circuit_id" placeholder="DIA-120045">
-            </label>
-            <label>
-              Public IP
-              <input name="public_ip" placeholder="203.0.113.10/30">
-            </label>
-            <label>
-              Contact
-              <input name="contact" placeholder="noc@example.com">
-            </label>
-            <label>
-              Status
-              <select name="status">
-                <option value="active">Active</option>
-                <option value="planned">Planned</option>
-                <option value="maintenance">Maintenance</option>
-              </select>
-            </label>
-            <button class="primary-action" type="submit">Add ISP</button>
-          </form>
-
-          <form class="asset-form" id="switchForm" data-form="switch">
-            <label>
-              Switch name
-              <input name="name" required placeholder="Core SW-01">
-            </label>
-            <label>
-              Location
-              <input name="location" placeholder="MDF Rack A">
-            </label>
-            <label>
-              Management IP
-              <input name="management_ip" placeholder="10.0.0.2">
-            </label>
-            <label>
-              Model
-              <input name="model" placeholder="Cisco C9300">
-            </label>
-            <div class="form-divider"></div>
-            <label>
-              <span class="label-row">
-                Number of ports
-                <span class="help-tip tooltip" tabindex="0" data-tooltip="Set this to the physical port count of the switch. Ports are named Port 1, Port 2, and so on.">?</span>
-              </span>
-              <input name="port_count" type="number" min="0" max="256" value="24">
-            </label>
-            <label>
-              Default port speed
-              <select name="port_speed">
-                <option value="1G">1G</option>
-                <option value="10G">10G</option>
-                <option value="25G">25G</option>
-                <option value="100G">100G</option>
-              </select>
-            </label>
-            <button class="primary-action" type="submit">Add Switch</button>
-          </form>
-
-          <form class="asset-form" id="portForm" data-form="port">
-            <label>
-              <span class="label-row">
-                Switch
-                <span class="help-tip tooltip" tabindex="0" data-tooltip="Select the switch to add ports to.">?</span>
-              </span>
-              <select name="switch_id" id="portSwitchSelect" required>
-                <option value="">Select a switch</option>
-              </select>
-            </label>
-            <label>
-              Port name / prefix
-              <input name="name" required placeholder="GigabitEthernet or Port ">
-            </label>
-            <div class="field-grid">
-              <label>
-                Count
-                <input name="count" type="number" min="1" max="256" value="1">
-              </label>
-              <label>
-                Start number
-                <input name="start" type="number" min="1" max="10000" value="1">
-              </label>
+          <!-- Switch Form -->
+          <div class="form-section" id="formSwitch">
+            <h4>Add Network Switch</h4>
+            <div class="form-field">
+              <label>Name</label>
+              <input type="text" id="swName" placeholder="e.g. Core-SW-01">
             </div>
-            <label>
-              Speed
-              <select name="speed">
+            <div class="form-field">
+              <label>Location</label>
+              <input type="text" id="swLoc" placeholder="MDF Rack A">
+            </div>
+            <div class="form-field">
+              <label>Management IP</label>
+              <input type="text" id="swIp" placeholder="10.0.0.2">
+            </div>
+            <div class="form-field">
+              <label>Model</label>
+              <input type="text" id="swModel" placeholder="Cisco C9300">
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Ports</label>
+                <select id="swPortCount">
+                  <option value="0">None</option>
+                  <option value="4">4</option>
+                  <option value="8">8</option>
+                  <option value="12">12</option>
+                  <option value="16">16</option>
+                  <option value="24" selected>24</option>
+                  <option value="48">48</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Speed</label>
+                <select id="swPortSpeed">
+                  <option value="1G">1G</option>
+                  <option value="10G" selected>10G</option>
+                  <option value="25G">25G</option>
+                  <option value="100G">100G</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-action">
+              <button class="btn btn-primary" id="addSwBtn">Add Switch</button>
+            </div>
+          </div>
+
+          <!-- Port Form -->
+          <div class="form-section" id="formPort">
+            <h4>Add Port</h4>
+            <div class="form-field">
+              <label>Switch</label>
+              <select id="portSwitch"><option value="">— Select —</option></select>
+            </div>
+            <div class="form-field">
+              <label>Port Name</label>
+              <input type="text" id="portName" placeholder="e.g. Gi0/1">
+            </div>
+            <div class="form-field">
+              <label>Speed</label>
+              <select id="portSpeed">
                 <option value="1G">1G</option>
-                <option value="10G">10G</option>
+                <option value="10G" selected>10G</option>
                 <option value="25G">25G</option>
                 <option value="100G">100G</option>
               </select>
-            </label>
-            <label>
-              VLAN
-              <input name="vlan" placeholder="e.g. 100">
-            </label>
-            <label>
-              Status
-              <select name="status">
-                <option value="active">Active</option>
-                <option value="planned">Planned</option>
-                <option value="maintenance">Maintenance</option>
-              </select>
-            </label>
-            <button class="primary-action" type="submit">Add Port(s)</button>
-          </form>
+            </div>
+            <div class="form-action">
+              <button class="btn btn-primary" id="addPortBtn">Add Port</button>
+            </div>
+          </div>
 
-          <form class="asset-form" id="connectionForm" data-form="connection">
-            <label>
-              Source Switch
-              <select name="source_switch" id="sourceSwitchSelect" required>
-                <option value="">Select source switch</option>
-              </select>
-            </label>
-            <label>
-              Source Port
-              <select name="source_port" id="sourcePortSelect" required>
-                <option value="">First select a source switch</option>
-              </select>
-            </label>
-            <div class="form-divider"></div>
-            <label>
-              Target Switch
-              <select name="target_switch" id="targetSwitchSelect" required>
-                <option value="">Select target switch</option>
-              </select>
-            </label>
-            <label>
-              Target Port
-              <select name="target_port" id="targetPortSelect" required>
-                <option value="">First select a target switch</option>
-              </select>
-            </label>
-            <div class="form-divider"></div>
-            <label>
-              Medium
-              <select name="medium">
+          <!-- Link Form -->
+          <div class="form-section" id="formLink">
+            <h4>Add Connection</h4>
+            <div class="form-field">
+              <label>Source</label>
+              <select id="linkSrc"><option value="">— Select —</option></select>
+            </div>
+            <div class="form-field">
+              <label>Target</label>
+              <select id="linkTgt"><option value="">— Select —</option></select>
+            </div>
+            <div class="form-field">
+              <label>Medium</label>
+              <select id="linkMedium">
                 <option value="fiber">Fiber</option>
                 <option value="wlan">WLAN</option>
               </select>
-            </label>
-            <label>
-              Label
-              <input name="label" placeholder="e.g. Link-01">
-            </label>
-            <label>
-              Bandwidth
-              <input name="bandwidth" placeholder="e.g. 10Gbps">
-            </label>
-            <button class="primary-action" type="submit">Add Link</button>
-          </form>
-
-          <p class="status-line" id="statusLine" role="status"></p>
-        </aside>
-
-        <section class="map-area" aria-label="Network map">
-            <div class="map-toolbar">
-              <div>
-                <h2>Topology</h2>
-                <p id="mapSubtitle">No assets yet</p>
-              </div>
-              <div class="map-actions">
-                <div class="tool-palette" aria-label="Topology tools">
-                  <button class="tool-btn is-active" data-tool="select" type="button" title="Select / Move">
-                    <span class="tool-icon">🖱</span>
-                  </button>
-                  <div class="tool-separator"></div>
-                  <button class="tool-btn" data-tool="add-isp" type="button" title="Add ISP">
-                    <img src="/isp.png" alt="ISP" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="add-switch" type="button" title="Add Switch">
-                    <img src="/network-switch.png" alt="Switch" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="add-node" type="button" title="Add Node">
-                    <img src="/square-blue.png" alt="Node" class="tool-img">
-                  </button>
-                  <div class="tool-separator"></div>
-                  <button class="tool-btn" data-tool="add-port" type="button" title="Add Port">
-                    <img src="/port-icon.png" alt="Port" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="add-fiber-port" type="button" title="Add Fiber Port">
-                    <img src="/fiber-port-icon.png" alt="Fiber Port" class="tool-img">
-                  </button>
-                  <div class="tool-separator"></div>
-                  <button class="tool-btn" data-tool="connect-arrow" type="button" title="Create Connection">
-                    <img src="/arrow.png" alt="Arrow" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="connect-double" type="button" title="Switch ↔ Switch">
-                    <img src="/double-arrow.png" alt="Double Arrow" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="connect-fiber-optic" type="button" title="ISP → Switch (Fiber)">
-                    <img src="/fiber-optic.png" alt="Fiber Optic" class="tool-img">
-                  </button>
-                  <button class="tool-btn" data-tool="connect-optical" type="button" title="Fiber Optic Connection">
-                    <img src="/optical-fiber.png" alt="Optical Fiber" class="tool-img">
-                  </button>
-                  <div class="tool-separator"></div>
-                  <button class="tool-btn" data-tool="shape-rect" type="button" title="Draw Rectangle">
-                    <span class="tool-icon">▭</span>
-                  </button>
-                  <button class="tool-btn" data-tool="shape-circle" type="button" title="Draw Circle">
-                    <span class="tool-icon">○</span>
-                  </button>
-                  <button class="tool-btn" data-tool="shape-line" type="button" title="Draw Line">
-                    <span class="tool-icon">╱</span>
-                  </button>
-                  <button class="tool-btn" data-tool="shape-label" type="button" title="Add Label">
-                    <span class="tool-icon">Aa</span>
-                  </button>
-                </div>
-                <div class="legend">
-                  <span><i class="fiber"></i>Fiber</span>
-                  <span><i class="wlan"></i>WLAN</span>
-                </div>
-                <div class="zoom-controls" aria-label="Topology zoom">
-                  <button class="icon-action tooltip" id="zoomOutButton" data-tooltip="Zoom out" aria-label="Zoom out" type="button">-</button>
-                  <button class="zoom-value tooltip" id="zoomResetButton" data-tooltip="Reset zoom" type="button"><span id="zoomValue">100%</span></button>
-                  <button class="icon-action tooltip" id="zoomInButton" data-tooltip="Zoom in" aria-label="Zoom in" type="button">+</button>
-                </div>
-                <button class="icon-help tooltip" data-tooltip="Drag topology nodes to move them. Port links stay attached to their switch to keep the map clean. Use zoom controls for large networks." aria-label="Topology guide" type="button">?</button>
-                <button class="ghost-action compact-action" id="resetLayoutButton" type="button">Auto layout</button>
-              </div>
             </div>
-          <div class="map-canvas" id="mapCanvas">
-            <div class="map-spacer" id="mapSpacer">
-              <div class="map-viewport" id="mapViewport">
-                <svg id="linkLayer" aria-hidden="true"></svg>
-                <div id="nodeLayer" class="node-layer"></div>
-              </div>
+            <div class="form-field">
+              <label>Bandwidth</label>
+              <select id="linkBw">
+                <option value="">None</option>
+                <option value="1Gbps">1 Gbps</option>
+                <option value="10Gbps" selected>10 Gbps</option>
+                <option value="25Gbps">25 Gbps</option>
+                <option value="40Gbps">40 Gbps</option>
+                <option value="100Gbps">100 Gbps</option>
+              </select>
             </div>
-            <div class="empty-state" id="emptyState">
-              <strong>Add an ISP or switch to start mapping.</strong>
+            <div class="form-field">
+              <label>Label</label>
+              <input type="text" id="linkLabel" placeholder="e.g. Link-01">
+            </div>
+            <div class="form-action">
+              <button class="btn btn-primary" id="addLinkBtn">Add Link</button>
             </div>
           </div>
-        </section>
 
-        <aside class="panel inventory-panel" aria-label="Network inventory">
-          <div class="inventory-header">
-            <h2>Inventory</h2>
-            <button class="ghost-action" id="refreshButton" type="button">Refresh</button>
+          <!-- VLAN Form -->
+          <div class="form-section" id="formVlan">
+            <h4>Create VLAN</h4>
+            <div class="form-field">
+              <label>VLAN ID</label>
+              <input type="text" id="vlanId" placeholder="100">
+            </div>
+            <div class="form-field">
+              <label>Name</label>
+              <input type="text" id="vlanName" placeholder="e.g. Management">
+            </div>
+            <div class="form-action">
+              <button class="btn btn-primary" id="addVlanBtn">Create VLAN</button>
+            </div>
+            <div style="margin-top:16px; border-top:1px solid var(--border-color); padding-top:12px;">
+              <h4>Existing VLANs</h4>
+              <div id="vlanList"></div>
+            </div>
           </div>
-          <div class="inventory-section">
-            <h3>ISPs</h3>
-            <div id="ispList" class="inventory-list"></div>
+        </div>
+      </aside>
+
+      <!-- Map Area -->
+      <main class="map-area">
+
+        <!-- Toolbar -->
+        <div class="map-toolbar">
+          <div class="tool-group">
+            <button class="tool-btn is-active" data-tool="select" title="Select / Move">🖱</button>
+            <div class="tool-separator"></div>
+            <button class="tool-btn" data-tool="add-isp" title="Add ISP">🌐</button>
+            <button class="tool-btn" data-tool="add-switch" title="Add Switch">🔌</button>
+            <button class="tool-btn" data-tool="add-node" title="Add Device">💻</button>
+            <div class="tool-separator"></div>
+            <button class="tool-btn" data-tool="connect-fiber" title="Fiber Link">━</button>
+            <button class="tool-btn" data-tool="connect-wlan" title="WLAN Link">┅</button>
+            <div class="tool-separator"></div>
+            <button class="tool-btn" data-tool="shape-rect" title="Rectangle">▭</button>
+            <button class="tool-btn" data-tool="shape-label" title="Label">Aa</button>
           </div>
-          <div class="inventory-section">
-            <h3>Switches</h3>
-            <div id="switchList" class="inventory-list"></div>
+
+          <div class="map-legend">
+            <span><span class="legend-line fiber"></span> Fiber</span>
+            <span><span class="legend-line wlan"></span> WLAN</span>
           </div>
-          <div class="inventory-section">
-            <h3>Links</h3>
-            <div id="connectionList" class="inventory-list"></div>
+
+          <div class="zoom-group">
+            <button class="zoom-btn" id="zoomOut" title="Zoom Out">−</button>
+            <span class="zoom-value" id="zoomValue">100%</span>
+            <button class="zoom-btn" id="zoomIn" title="Zoom In">+</button>
           </div>
-        </aside>
+          <button class="btn-ghost btn-sm" id="autoLayoutBtn">Auto Layout</button>
+          <button class="btn-ghost btn-sm" id="scanBtn">🔍 Scan</button>
+          <button class="btn-ghost btn-sm" id="refreshBtn">🔄 Refresh</button>
+        </div>
+
+        <!-- Canvas -->
+        <div class="map-canvas" id="mapCanvas">
+          <div class="map-viewport" id="mapViewport">
+            <svg id="shapeLayer"></svg>
+            <svg id="linkLayer"></svg>
+            <div id="nodeLayer" class="node-layer"></div>
+          </div>
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🌐</div>
+            <h3>No Network Assets Yet</h3>
+            <p>Add an ISP or Switch using the left sidebar,<br>or click a tool above to start mapping.</p>
+          </div>
+        </div>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+          <span class="status-msg" id="statusMsg">Ready</span>
+          <div class="status-info">
+            <span id="statusZoom">Zoom: 100%</span>
+            <span id="statusNodes">Nodes: 0</span>
+            <span id="statusMonitor">Monitor: Active</span>
+          </div>
+        </div>
       </main>
+
+      <!-- Right Sidebar (Inventory) -->
+      <aside class="sidebar-right" id="sidebarRight">
+        <div class="sidebar-right-header">
+          <h3>📦 Inventory</h3>
+          <button class="btn-ghost btn-sm" id="refreshInventoryBtn">Refresh</button>
+        </div>
+        <input type="text" class="inventory-search" id="invSearch" placeholder="🔍 Search inventory...">
+        <div class="inventory-content" id="invContent"></div>
+      </aside>
+
     </div>
-  </body>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════ -->
+  <!--  TOAST CONTAINER                                      -->
+  <!-- ════════════════════════════════════════════════════ -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ════════════════════════════════════════════════════ -->
+  <!--  MODAL OVERLAY                                        -->
+  <!-- ════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal</h3>
+        <button class="modal-close" id="modalCloseBtn">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter"></div>
+    </div>
+  </div>
+</body>
 </html>

@@ -1,0 +1,153 @@
+You are a senior UI/UX engineer and enterprise network software architect.
+
+I want you to redesign and improve my Python desktop application called "Network Mapper Pro", an enterprise network topology and monitoring tool.
+
+The application currently includes:
+- Topology canvas
+- ISP/Switch/Port/VLAN creation
+- Device inventory panel
+- Link creation between devices
+- Dark theme UI
+- Dashboard mode
+- Zoom controls
+- Undo system
+- Monitoring status
+- Export/settings/logs system
+
+My goal is to make it feel like a modern enterprise-grade application similar to:
+- SolarWinds
+- PRTG
+- Cisco DNA Center
+- UniFi Controller
+- The Dude
+- NetBrain
+
+IMPORTANT REQUIREMENTS:
+- Keep the UI modern and clean
+- Use a professional dark theme
+- Prioritize usability and scalability
+- Optimize for large network topologies
+- Focus on real-world network engineer workflows
+- Make the app feel premium and responsive
+- Avoid cluttered layouts
+- Use smooth animations and polished interactions
+
+TECH STACK:
+- Python
+- Prefer PySide6 / PyQt6
+- QGraphicsScene for topology rendering
+- SQLite/PostgreSQL support
+- Async monitoring architecture
+
+I want improvements in the following areas:
+
+1. VISUAL DESIGN
+- Better spacing and typography
+- Improved button hierarchy
+- Professional icon system
+- Modern toolbar layout
+- Better color system
+- Cleaner panels
+- Better selected-state highlighting
+- Adaptive/dynamic layouts
+
+2. TOPOLOGY ENGINE
+- Smooth zoom/pan
+- Auto-layout engine
+- Grid snapping
+- Multi-select
+- Minimap
+- Right-click context menus
+- Drag-and-drop improvements
+- Better link rendering
+- Curved/smart routing lines
+- Animated traffic visualization
+- Link utilization indicators
+
+3. DEVICE SYSTEM
+- Realistic device icons
+- Device templates
+- Device status indicators
+- Hover tooltips
+- Port visualization
+- VLAN overlays
+- Interface statistics
+- Grouping and clustering
+
+4. NETWORK MONITORING
+- Real-time monitoring
+- SNMP polling
+- CPU/RAM graphs
+- Interface bandwidth graphs
+- Packet loss alerts
+- Device health indicators
+- Alert system
+- Historical metrics
+
+5. USER EXPERIENCE
+- Keyboard shortcuts
+- Better forms
+- Inline validation
+- Dockable panels
+- Customizable workspace
+- Faster workflows
+- Better onboarding
+- Search/filter system
+
+6. PERFORMANCE
+- Efficient rendering for large topologies
+- Lazy loading
+- Scene optimization
+- Async tasks
+- Thread-safe updates
+- Memory optimization
+
+7. ENTERPRISE FEATURES
+- RBAC/user roles
+- Audit logs
+- Config backup
+- SSH integration
+- Auto discovery using LLDP/CDP
+- VLAN mapping
+- IPAM integration
+- Export to PNG/PDF/Visio
+- Project save/load system
+
+8. MODERN UI FEATURES
+- Smooth animations
+- Hover effects
+- Toast notifications
+- Floating tool panels
+- Command palette
+- Theme customization
+- Light/Dark modes
+
+9. CODE ARCHITECTURE
+Provide recommendations for:
+- Project structure
+- MVC/MVVM architecture
+- Modular design
+- Plugin system
+- State management
+- Database abstraction
+- Event system
+
+10. OUTPUT FORMAT
+For every improvement:
+- Explain WHY it improves the app
+- Show HOW to implement it
+- Suggest Python libraries/frameworks
+- Suggest UI layout improvements
+- Suggest scalable architecture decisions
+- Include sample PySide6/PyQt6 code where useful
+
+Also provide:
+- A redesigned UI concept
+- Suggested layout hierarchy
+- Recommended color palette
+- Suggested font system
+- Best practices for enterprise desktop apps
+- Performance optimization strategy
+- A phased development roadmap
+
+The final result should feel like a premium enterprise network management platform built by a professional software company.
